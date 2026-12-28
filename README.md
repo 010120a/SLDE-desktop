@@ -1,2 +1,2 @@
 # SLDE-desktop
-Fast and lightweight desktop enviroment for Linux.
+Fast and lightweight desktop environment for Linux.
